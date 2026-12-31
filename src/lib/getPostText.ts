@@ -1,8 +1,6 @@
 import lang_en from './lang_en.json' with { type: 'json' };
 
 function getRandomInt(max) {
-  // Quote selection only — not used for security-sensitive randomness.
-  // eslint-disable-next-line sonarjs/pseudo-random -- intentional non-crypto RNG for picking quotes
   return Math.floor(Math.random() * max);
 }
 
